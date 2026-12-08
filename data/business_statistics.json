@@ -1,0 +1,47 @@
+{
+    "dataset_overview": {
+        "total_complaints": 115000,
+        "date_range": "2024-01-01 to 2026-10-28"
+    },
+    "top_products": {
+        "Credit reporting or other personal consumer reports": 96977,
+        "Debt collection": 7889,
+        "Credit card": 3140,
+        "Checking or savings account": 2308,
+        "Money transfer, virtual currency, or money service": 1208
+    },
+    "company_response_outcomes": {
+        "Closed with explanation": 61979,
+        "Closed with non-monetary relief": 50262,
+        "In progress": 1344,
+        "Closed with monetary relief": 952,
+        "Untimely response": 463
+    },
+    "timely_response": {
+        "Yes": 113661,
+        "No": 1339
+    },
+    "top_companies": {
+        "Equifax": 32115,
+        "TransUnion": 31835,
+        "Experian": 29108
+    },
+    "sql_findings": {
+        "untimely_response_rates": {
+            "Student loans": 32.03,
+            "Debt or credit management": 16.67,
+            "Mortgage": 15.55,
+            "Payday or personal loans": 14.37,
+            "Credit reporting": 0.23
+        },
+        "monetary_relief_rates": {
+            "Prepaid products": 19.11,
+            "Credit card": 13.22,
+            "Checking or savings": 13.17
+        }
+    },
+    "top_companies_summary": {
+        "combined_complaints": 93058,
+        "combined_percentage": 80.92
+    }
+}
