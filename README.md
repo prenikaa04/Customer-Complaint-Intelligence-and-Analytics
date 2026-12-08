@@ -164,8 +164,9 @@ The assistant uses a structured JSON file containing verified statistics from th
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/prenikaa04/AI-Powered-Customer-Complaints-Analysis.git
-cd AI-Powered-Customer-Complaints-Analysis
+git clone https://github.com/prenikaa04/Customer-Complaint-Intelligence-and-Analytics.git
+cd Customer-Complaint-Intelligence-and-Analytics
+
 ```
 
 ### 2. Install Dependencies
