@@ -1,8 +1,8 @@
-# 📊 AI-Powered Customer Complaints Analysis
+# 📊 Customer Complaint Intelligence & Analytics
 
 ## 📌 Overview
 
-This project follows an end-to-end analytics workflow, from data preparation and exploratory analysis to SQL-based investigation and interactive dashboard development. It also incorporates an AI-powered assistant that allows users to explore the findings through natural-language questions, bringing together traditional data analytics and practical AI integration.
+This project follows an end-to-end analytics workflow, from data preparation and exploratory analysis to SQL based investigation and interactive dashboard development. It also incorporates an AI powered assistant that allows users to explore the findings through natural language questions, bringing together traditional data analytics and practical AI integration.
 
 ## 🎯 Business Problem
 
