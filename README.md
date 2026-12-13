@@ -39,52 +39,6 @@ The goal is to support informed decision-making through data analysis, interacti
 | OpenRouter API | AI assistant integration |
 | Jupyter Notebook | Analysis and experimentation |
 
-## 📁 Project Structure
-
-```text
-AI-Powered-Customer-Complaints-Analysis/
-│
-├── data/
-│   ├── business_statistics.json
-│   └── complaints_cleaned.zip
-│
-├── notebooks/
-│   ├── customer_complaints.ipynb
-│   └── ai_integration.ipynb
-│
-├── sql/
-│   └── customer_complaints_analysis.sql
-│
-├── src/
-│   ├── .env.example
-│   ├── assistant.py
-│   ├── config.py
-│   ├── main.py
-│   └── requirements.txt
-│
-├── visualizations/
-│   ├── 01_top_10_products.png
-│   ├── 02_top_10_issues.png
-│   ├── 03_monthly_complaint_trend.png
-│   ├── 04_company_response_outcomes.png
-│   ├── 05_timely_vs_untimely.png
-│   ├── 06_top_10_states.png
-│   ├── 07_top_10_companies.png
-│   ├── 08_forwarding_delay_distribution.png
-│   └── 09_response_by_product.png
-│
-├── powerbi/
-│   ├── Customer_Complaints_Analysis_Dashboard.pbix
-│   ├── Customer_Complaints_Analysis_Dashboard_Page_1.png
-│   ├── Customer_Complaints_Analysis_Dashboard_Page_2.png
-│   ├── Customer_Complaints_Analysis_Dashboard_Page_3.png
-│   └── Customer_Complaints_Analysis_Dashboard_Page_4.png
-│
-├── report/
-│   └── Customer Complaints Analysis Final Project Report.pdf
-│
-└── .gitignore
-```
 
 ## 📂 Dataset Overview
 
@@ -158,6 +112,53 @@ An AI assistant was integrated using the OpenRouter API to make the project's an
 - Includes basic input validation and error handling.
 
 The assistant uses a structured JSON file containing verified statistics from the analysis. This keeps responses grounded in the project's calculated findings rather than allowing the model to independently invent figures or claim access to the complete dataset.
+
+## 📁 Project Structure
+
+```text
+AI-Powered-Customer-Complaints-Analysis/
+│
+├── data/
+│   ├── business_statistics.json
+│   └── complaints_cleaned.zip
+│
+├── notebooks/
+│   ├── customer_complaints.ipynb
+│   └── ai_integration.ipynb
+│
+├── sql/
+│   └── customer_complaints_analysis.sql
+│
+├── src/
+│   ├── .env.example
+│   ├── assistant.py
+│   ├── config.py
+│   ├── main.py
+│   └── requirements.txt
+│
+├── visualizations/
+│   ├── 01_top_10_products.png
+│   ├── 02_top_10_issues.png
+│   ├── 03_monthly_complaint_trend.png
+│   ├── 04_company_response_outcomes.png
+│   ├── 05_timely_vs_untimely.png
+│   ├── 06_top_10_states.png
+│   ├── 07_top_10_companies.png
+│   ├── 08_forwarding_delay_distribution.png
+│   └── 09_response_by_product.png
+│
+├── powerbi/
+│   ├── Customer_Complaints_Analysis_Dashboard.pbix
+│   ├── Customer_Complaints_Analysis_Dashboard_Page_1.png
+│   ├── Customer_Complaints_Analysis_Dashboard_Page_2.png
+│   ├── Customer_Complaints_Analysis_Dashboard_Page_3.png
+│   └── Customer_Complaints_Analysis_Dashboard_Page_4.png
+│
+├── report/
+│   └── Customer Complaints Analysis Final Project Report.pdf
+│
+└── .gitignore
+```
 
 ## 🚀 Getting Started
 
